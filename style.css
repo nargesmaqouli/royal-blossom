@@ -1,0 +1,382 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    height: 100px;
+    background-color: #e7bfc5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+header h1{
+    font-size: 28px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.top-bar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background:url(header.jpg);
+    background-position: 250px;
+}
+/* جستجو */
+.search-box{
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+.search-box input{
+    width: 250px;
+    height: 40px;
+    
+    border: 1px solid gray;
+    border-radius: 20px;
+
+    padding-left: 10px;
+}
+.search-box button{
+    width: 40px;
+    border-radius: 50%;
+    border: none;
+
+    cursor: pointer;
+}
+/* منو */
+.menu{
+    position: relative;
+    
+}
+.menu span{
+    font-size: 35px;
+    cursor: pointer;
+}
+.submenu{
+    display: none;
+    border-radius: 8px;
+    position: absolute;
+    top: 40px;
+    right: 0;
+
+    list-style: none;
+
+    background-color: white;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+.submenu li a{
+    display: block;
+
+    padding: 10px 20px;
+
+    text-decoration: none;
+    color: black;
+}
+.submenu li a:hover{
+    background-color: lightpink;
+}
+/* Hover */
+.menu:hover .submenu{
+    display: block;
+}
+.text {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin: 15px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #cc758f;
+    text-shadow: 1px 5px 12px rgb(200, 130, 216);
+    font-size: 25px;
+}
+/*متن*/
+.flower{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 20px;
+    padding: 20px;
+    color: #650737;
+    font-size: 20px;
+    text-align: center;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.homeplanet{
+    width: 350px;
+    height: 590px;
+}
+
+.gol{
+    background-color: #cc758f;
+    border-radius: 8px;
+    box-shadow: 5px 5px 10px gray;
+    overflow: auto;
+    width: 350px;
+    height: 590px;
+    margin: 10px;
+    text-align: center;
+}
+.gol h3{
+    color: rgb(234, 224, 224);
+    font-weight: bold;
+    font-size: 2.5rem;
+}
+.gol:hover{
+    box-shadow: 6px 12px 7px gray;
+
+}
+.gol img{
+    width: 100%;
+    height: 380px;
+    padding: 5px;
+    border-radius: 15px;
+    overflow:hidden;
+}
+.one{
+    padding: 15px;
+}
+.one p{
+    font-size: 18px;
+    margin: 10px;
+}
+.buy{
+    background-color: #b160ae;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+.buy:hover{
+    background-color: #751947;
+    box-shadow:  3px 6px 7px hsl(317, 73%, 78%);
+}
+.gol1{
+    background-color: #cc758f;
+    border-radius: 8px;
+    box-shadow: 5px 5px 10px gray;
+    overflow: auto;
+    width: 350px;
+    height: 590px;
+    margin: 10px;
+    text-align: center;
+}
+.gol1 h3{
+    color: rgb(234, 224, 224);
+    font-weight: bold;
+    font-size: 2.5rem;
+}
+.gol1:hover{
+    box-shadow: 6px 12px 7px gray;
+
+}
+.gol1 img{
+    width: 100%;
+    height: 380px;
+    padding: 5px;
+    border-radius: 15px;
+    overflow:hidden;
+}
+.two{
+    padding: 15px;
+}
+.two p{
+    font-size: 18px;
+    margin: 10px;
+}
+.gol2{
+    background-color: #cc758f;
+    border-radius: 8px;
+    box-shadow: 5px 5px 10px gray;
+    overflow: auto;
+    width: 350px;
+    height: 590px;
+    margin: 10px;
+    text-align: center;
+}
+.gol2 h3{
+    color: rgb(234, 224, 224);
+    font-weight: bold;
+    font-size: 2.0rem;
+}
+.gol2:hover{
+    box-shadow: 6px 12px 7px gray;
+
+}
+.gol2 img{
+    width: 100%;
+    height: 380px;
+    padding: 5px;
+    border-radius: 15px;
+    overflow:hidden;
+}
+.three{
+    padding: 15px;
+}
+.three p{
+    font-size: 18px;
+    margin: 10px;
+}
+.gol3{
+    background-color: #cc758f;
+    border-radius: 8px;
+    box-shadow: 5px 5px 10px gray;
+    overflow: auto;
+    width: 350px;
+    height: 590px;
+    margin: 10px;
+    text-align: center;
+}
+.gol3 h3{
+    color: rgb(234, 224, 224);
+    font-weight: bold;
+    font-size: 2.5rem;
+}
+.gol3:hover{
+    box-shadow: 6px 12px 7px gray;
+
+}
+.gol3 img{
+    width: 100%;
+    height: 380px;
+    padding: 5px;
+    border-radius: 15px;
+    overflow:hidden;
+}
+.four{
+    padding: 15px;
+}
+.four p{
+    font-size: 18px;
+    margin: 10px;
+}
+
+.gol4{
+    background-color: #cc758f;
+    border-radius: 8px;
+    box-shadow: 5px 5px 10px gray;
+    overflow: auto;
+    width: 350px;
+    height: 590px;
+    margin: 10px;
+    text-align: center;
+}
+.gol4 h3{
+    color: rgb(234, 224, 224);
+    font-weight: bold;
+    font-size: 2.2rem;
+}
+.gol4:hover{
+    box-shadow: 6px 12px 7px gray;
+
+}
+.gol4 img{
+    width: 100%;
+    height: 380px;
+    padding: 5px;
+    border-radius: 15px;
+    overflow:hidden;
+}
+.five{
+    padding: 15px;
+}
+.five p{
+    font-size: 18px;
+    margin: 10px;
+}
+.gol5{
+    background-color: #cc758f;
+    border-radius: 8px;
+    box-shadow: 5px 5px 10px gray;
+    overflow: auto;
+    width: 350px;
+    height: 590px;
+    margin: 10px;
+    text-align: center;
+}
+.gol5 h3{
+    color: rgb(234, 224, 224);
+    font-weight: bold;
+    font-size: 2.5rem;
+}
+.gol5:hover{
+    box-shadow: 6px 12px 7px gray;
+
+}
+.gol5 img{
+    width: 100%;
+    height: 380px;
+    padding: 5px;
+    border-radius: 15px;
+    overflow:hidden;
+}
+.six{
+    padding: 15px;
+}
+.six p{
+    font-size: 18px;
+    margin: 10px;
+}
+.contenu{
+    background-color: #6a4169;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+.contenu:hover{
+    background-color: #c54987;
+    box-shadow:  3px 6px 7px #941c72;
+}
+.flowerss{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+a:hover{
+    text-decoration: none; 
+}
+
+/*footer*/
+footer{
+    background-color:#e7bfc5;
+    color:#000000;
+    padding:40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-section a{
+    color:rgb(170, 27, 67);
+    text-decoration:none;
+    font-weight: bold;
+    margin: 10px;
+}
+.footer-section{
+    padding: 20px;
+    margin: 20px;
+}
+.footer-section p{
+    margin: 10px;
+}
+.footer-section a:hover{
+    color:#ffe4ec;
+}
+.copyright{
+    background-color:#c98d9c;
+    color:white;
+    text-align:center;
+    display: flex;
+    padding:15px;
+}
